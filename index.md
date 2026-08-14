@@ -10,9 +10,9 @@ series: Passionszeit 2024
 summary: "Wenn das nur so einfach wäre mit der Nachfolge! Wenn das Leben krumme Linien schreibt und ich das Ziel aus den Augen verliere, brauche ich nue die Erinnerung: Schau auf Jesus! Alle Augen auf ihn!"
 source: pfarrplaner
 source_id: "42@planer.pfarr.tools"
-cover: cover.
+cover: alle-augen-auf-dich.jpg
 cover_alt: "Titelbild zur Predigt \"Alle Augen auf dich\"."
-audio: audio.mp3
+audio: alle-augen-auf-dich.mp3
 audio_duration: "13:55"
 legacy_id: 433
 events:
